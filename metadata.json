@@ -1,0 +1,5 @@
+{
+  "name": "Pickleball League Rules Bot",
+  "description": "A chatbot that answers questions about Play TEAM Pickleball league regulations and rules.",
+  "requestFramePermissions": []
+}
